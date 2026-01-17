@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\bin\Debug\net10.0\Ejercicio_Listas_Enlazadas.exe
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\bin\Debug\net10.0\Ejercicio_Listas_Enlazadas.deps.json
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\bin\Debug\net10.0\Ejercicio_Listas_Enlazadas.runtimeconfig.json
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\bin\Debug\net10.0\Ejercicio_Listas_Enlazadas.dll
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\bin\Debug\net10.0\Ejercicio_Listas_Enlazadas.pdb
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\Ejercicio_Listas_Enlazadas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\Ejercicio_Listas_Enlazadas.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\Ejercicio_Listas_Enlazadas.AssemblyInfo.cs
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\Ejercicio_Listas_Enlazadas.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\Ejercicio_Listas_Enlazadas.dll
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\refint\Ejercicio_Listas_Enlazadas.dll
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\Ejercicio_Listas_Enlazadas.pdb
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\Ejercicio_Listas_Enlazadas.genruntimeconfig.cache
+C:\Users\Asus\Desktop\Ejercicio_Listas_Enlazadas\obj\Debug\net10.0\ref\Ejercicio_Listas_Enlazadas.dll
